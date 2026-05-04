@@ -1,3 +1,11 @@
+# Author: Nina Gilshteyn, M.S.
+# Affiliation: Deeds Lab, UCLA — Department of Integrative Biology & Physiology
+# Status: Manuscript in preparation — "The Biology is in The Tails: Skewness and Upregulation in scRNA-seq Data"
+#         Based on: Gilshteyn, N. (2024). The Biology is in The Tails: Skewness and Upregulation in scRNA-seq.
+#         UCLA. ProQuest ID: Gilshteyn_ucla_0031N_23577. Merritt ID: ark:/13030/m5b96p3g.
+#         Retrieved from https://escholarship.org/uc/item/8p46s4ck
+# Profile: ninagilshteyn.github.io · github.com/NinaGilshteyn
+
 import pandas as pd
 from mod_2Gene_Comparison import get_image_only
 

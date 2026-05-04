@@ -1,3 +1,10 @@
+# Author: Nina Gilshteyn, M.S.
+# Affiliation: Deeds Lab, UCLA — Department of Integrative Biology & Physiology
+# Status: Manuscript in preparation — "The Biology is in The Tails: Skewness and Upregulation in scRNA-seq Data"
+#         Based on: Gilshteyn, N. (2024). The Biology is in The Tails: Skewness and Upregulation in scRNA-seq.
+#         UCLA. ProQuest ID: Gilshteyn_ucla_0031N_23577. Merritt ID: ark:/13030/m5b96p3g.
+#         Retrieved from https://escholarship.org/uc/item/8p46s4ck
+# Profile: ninagilshteyn.github.io · github.com/NinaGilshteyn
 
 import matplotlib.pyplot as plt
 
@@ -24,7 +31,7 @@ def fit_to_adobe(width_in_adobe, height_in_adobe,fig, ax,outputname, BAR, ymax_b
     ax.set_position([left, bottom, width, height])
 
     if BAR == 1:
-        tick_len = max(3, int(height_in_adobe * 0.12))  # e.g. 10pt axis -> ~3�4
+        tick_len = max(3, int(height_in_adobe * 0.12))  # e.g. 10pt axis -> ~3�4
         ax.tick_params(length=tick_len)
         ax.set_ylim(0, ymax_bar)
         ax.set_yticks(yticks_bar)
