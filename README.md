@@ -8,7 +8,7 @@ This pipeline compares RNA-seq expression distributions between two experimental
 
 1. Visualizes overlaid expression distributions
 2. Computes observed statistics (mean difference, median difference, and a combined "metaweight")
-3. Generates a null distribution via bootstrap resampling across 200 parallel HPC jobs
+3. Generates a null distribution via 500 resampling across 200 parallel HPC jobs
 4. Calculates two-sided p-values and produces publication-ready figures
 
 The "metaweight" statistic is defined as `|Δmean| - |Δmedian|`, combining location and distributional shape differences into a single effect size metric.
