@@ -1,0 +1,48 @@
+DGE Bootstrap Analysis Pipeline — Commercial Use License
+Copyright (c) 2026 Nina Gilshteyn
+
+All rights reserved.
+
+ACADEMIC AND NON-COMMERCIAL USE
+
+Permission is granted at no cost to individuals obtaining a copy of this software
+and documentation to use, copy, modify, and distribute it exclusively for academic
+research, educational, or non-commercial purposes, subject to these conditions:
+
+1. The copyright and license notices must appear in all copies or substantial
+   portions of the software.
+
+2. Academic publications using this software must cite:
+   "Gilshteyn, N. & Deeds, E.J. (in preparation). The Biology is in The Tails:
+   Skewness and Upregulation in scRNA-seq Data."
+
+3. Redistributions must retain the license and copyright notice without
+   misrepresenting the software's origin.
+
+4. The author's name cannot be used to endorse derived products without prior
+   written permission.
+
+COMMERCIAL USE — PROHIBITED WITHOUT LICENSE
+
+Commercial use of this software is strictly prohibited without a separate written
+license agreement. Commercial use includes, but is not limited to:
+
+  - Incorporating this software into products or services offered for sale
+  - Using this software to provide compensated services or consulting
+  - Sublicensing or redistributing this software for commercial gain
+  - Deploying this software in a commercial or for-profit environment
+
+To obtain a commercial license, contact:
+
+  Nina Gilshteyn, M.S.
+  ninagilshteyn@gmail.com
+  https://ninagilshteyn.github.io
+
+DISCLAIMER
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE
+LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF
+CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
